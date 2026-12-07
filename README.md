@@ -23,6 +23,10 @@ Una serie en la que aplico los 8 modelos de una arquitectura de negocio a un sec
 
 💡 Consejo 1 · [Primero el valor, después el diagrama](https://youtu.be/8fqA6mUfjsw)
 
+## 📚 ¿Estás aprendiendo?
+
+Empieza por la **[Ruta: de programador a arquitecto](https://github.com/rafareyesarq/ruta-de-programador-a-arquitecto)**: más de 150 ejemplos en español, ordenados en 5 etapas, desde tu primer bucle en C hasta modelar los procesos de un negocio.
+
 ## 🔗 Dónde encontrarme
 
 [LinkedIn](https://www.linkedin.com/in/rafareyesarq) · [YouTube](https://www.youtube.com/@rafareyesarq) · [Instagram](https://www.instagram.com/rafareyesarq)
